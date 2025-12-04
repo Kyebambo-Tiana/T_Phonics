@@ -1,6 +1,6 @@
-# w_phonics
+# W Phonics
 
-A new Flutter project.
+Phonics learning app.
 
 ## Getting Started
 

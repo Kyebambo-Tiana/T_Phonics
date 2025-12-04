@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:just_audio/just_audio.dart';
-import 'package:w_phonics/models/phonics_character.dart';
-import 'package:w_phonics/models/sounding_item.dart';
-import 'package:w_phonics/widgets/phonics_item_card.dart';
+import 'package:w_phonics1/models/phonics_character.dart';
+import 'package:w_phonics1/models/sounding_item.dart';
+import 'package:w_phonics1/widgets/phonics_item_card.dart';
 
 class SoundingSectionWidget extends StatefulWidget {
   const SoundingSectionWidget({
@@ -74,7 +74,7 @@ class _SoundingItemWidgetState extends State<SoundingItemWidget> {
       },
       child: Column(
         children: [
-          Container(child: Image.asset(widget.soundingItem.image)),
+          Image.asset(widget.soundingItem.image),
           if (showText) Text(widget.soundingItem.name),
         ],
       ),

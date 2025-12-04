@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:w_phonics/pages/home_page.dart';
-import 'package:w_phonics/widgets/custom_textfield.dart';
-import 'package:w_phonics/widgets/password_textfield.dart';
-import 'package:w_phonics/widgets/signup_section.dart';
-import 'package:w_phonics/widgets/type_of_user_selection_section.dart';
+import 'package:w_phonics1/pages/home_page.dart';
+// removed unused imports
+import 'package:w_phonics1/widgets/signup_section.dart';
+import 'package:w_phonics1/widgets/type_of_user_selection_section.dart';
 
 class SignupPage extends StatefulWidget {
   const SignupPage({super.key});
@@ -35,7 +34,7 @@ class _SignupPageState extends State<SignupPage> {
                   key: Key("grid1"),
                   heading: "Are you a guardian or a teacher",
                   options: ["Guardian", "Tutor", "Teacher", "Other"],
-                  onSelect: (selectedItems) => print(selectedItems),
+                  onSelect: (selectedItems) => debugPrint(selectedItems.toString()),
                 ),
               ),
             if (currentPageIndex == 2)
@@ -45,7 +44,7 @@ class _SignupPageState extends State<SignupPage> {
                   heading: "Select your child's age",
                   options: ["0-3", "3-5", "5-8", "8+"],
                   onSelect: (listOfSelection) {
-                    print(listOfSelection);
+                    debugPrint(listOfSelection.toString());
                   },
                 ),
               ),

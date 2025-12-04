@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:just_audio/just_audio.dart';
-import 'package:w_phonics/models/phonics_character.dart';
-import 'package:w_phonics/pages/flashcard_page.dart';
-import 'package:w_phonics/pages/formation_page.dart';
-import 'package:w_phonics/widgets/phonics_item_card.dart';
-import 'package:w_phonics/widgets/sounding_section_widget.dart';
+import 'package:w_phonics1/models/phonics_character.dart';
+import 'package:w_phonics1/pages/flashcard_page.dart';
+import 'package:w_phonics1/pages/formation_page.dart';
+import 'package:w_phonics1/widgets/phonics_item_card.dart';
+import 'package:w_phonics1/widgets/sounding_section_widget.dart';
 
 class LessonItemPage extends StatefulWidget {
   const LessonItemPage({
@@ -241,8 +241,8 @@ class _SongPlayerWidgetState extends State<SongPlayerWidget> {
       currentSeconds = duration.inSeconds.toDouble();
 
       // Check if audio has reached the end
-      if(currentSeconds >= maxSeconds){
-        print("came in to the end");
+      if (currentSeconds >= maxSeconds) {
+        debugPrint("audio reached end");
         playing = false;  // Update playing state
         justAudio.stop(); // Stop the audio player
       }
@@ -262,46 +262,44 @@ class _SongPlayerWidgetState extends State<SongPlayerWidget> {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      child: Column(
-        children: [
-          // Slider section - shows playback progress and allows seeking
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.end,
-            children: [
-              // Slider to show current position and allow user to seek to different positions
-              Slider(
-                value: currentSeconds,  // Current playback position
-                max: maxSeconds,        // Total duration of audio
-                onChanged: (position) {
-                  // When user drags slider, seek to that position in the audio
-                  justAudio.seek(Duration(seconds: position.toInt()));
-                },
-              ),
-              // Display current playback time in seconds
-              Text(currentSeconds.toString())
-            ],
-          ),
-          // Play/Pause button - toggles audio playback
-          IconButton(
-            onPressed: () {
-              if (playing) {
-                // If currently playing, stop the audio
-                playing = false;
-                justAudio.stop();
-              } else {
-                // If not playing, start playback
-                playing = true;
-                justAudio.play();
-              }
-              // Rebuild to update the icon (play vs pause)
-              setState(() {});
-            },
-            // Show pause icon when playing, play icon when stopped
-            icon: Icon(playing ? Icons.pause_circle : Icons.play_circle, size: 60,),
-          ),
-        ],
-      ),
+    return Column(
+      children: [
+        // Slider section - shows playback progress and allows seeking
+        Column(
+          crossAxisAlignment: CrossAxisAlignment.end,
+          children: [
+            // Slider to show current position and allow user to seek to different positions
+            Slider(
+              value: currentSeconds, // Current playback position
+              max: maxSeconds, // Total duration of audio
+              onChanged: (position) {
+                // When user drags slider, seek to that position in the audio
+                justAudio.seek(Duration(seconds: position.toInt()));
+              },
+            ),
+            // Display current playback time in seconds
+            Text(currentSeconds.toString()),
+          ],
+        ),
+        // Play/Pause button - toggles audio playback
+        IconButton(
+          onPressed: () {
+            if (playing) {
+              // If currently playing, stop the audio
+              playing = false;
+              justAudio.stop();
+            } else {
+              // If not playing, start playback
+              playing = true;
+              justAudio.play();
+            }
+            // Rebuild to update the icon (play vs pause)
+            setState(() {});
+          },
+          // Show pause icon when playing, play icon when stopped
+          icon: Icon(playing ? Icons.pause_circle : Icons.play_circle, size: 60),
+        ),
+      ],
     );
   }
 }

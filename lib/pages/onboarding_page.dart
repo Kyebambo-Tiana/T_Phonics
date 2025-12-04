@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
-import 'package:w_phonics/pages/signup_page.dart';
+import 'package:w_phonics1/pages/signup_page.dart';
 
 class OnboardingPage extends StatelessWidget {
   const OnboardingPage({super.key});

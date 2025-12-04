@@ -1,5 +1,5 @@
-import 'package:w_phonics/models/sounding_item.dart';
-import 'package:w_phonics/models/writing_item.dart';
+import 'package:w_phonics1/models/sounding_item.dart';
+import 'package:w_phonics1/models/writing_item.dart';
 
 class PhonicsCharacter {
   final String character;

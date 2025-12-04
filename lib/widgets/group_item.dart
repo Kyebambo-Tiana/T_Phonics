@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:w_phonics/models/phonics_character.dart';
-import 'package:w_phonics/models/phonics_group.dart';
-import 'package:w_phonics/pages/lesson_item_page.dart';
+import 'package:w_phonics1/models/phonics_character.dart';
+import 'package:w_phonics1/models/phonics_group.dart';
+import 'package:w_phonics1/pages/lesson_item_page.dart';
 
 class GroupItem extends StatefulWidget {
   const GroupItem({super.key, required this.phonicsGroup});
@@ -14,7 +14,7 @@ class GroupItem extends StatefulWidget {
 class _GroupItemState extends State<GroupItem> {
   @override
   Widget build(BuildContext context) {
-    return Container(
+    return SizedBox(
       height: 400,
       child: Stack(
         children: [

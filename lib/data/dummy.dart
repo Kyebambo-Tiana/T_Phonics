@@ -1,10 +1,10 @@
 
 // Dummy sounding items
 import 'package:flutter/material.dart';
-import 'package:w_phonics/models/phonics_character.dart';
-import 'package:w_phonics/models/phonics_group.dart';
-import 'package:w_phonics/models/sounding_item.dart';
-import 'package:w_phonics/models/writing_item.dart';
+import 'package:w_phonics1/models/phonics_character.dart';
+import 'package:w_phonics1/models/phonics_group.dart';
+import 'package:w_phonics1/models/sounding_item.dart';
+import 'package:w_phonics1/models/writing_item.dart';
 
 final _dummySoundingItems = [
   SoundingItem(image: "assets/images/snail.png", audio: "assets/audio/snail.mp3", name: "Snail"),
@@ -176,7 +176,7 @@ final List<PhonicsCharacter> _phonicsCharacters = [
 ];
 
 // Phonics Groups with characters fully mapped
-final List<PhonicsGroup> PHONICS_GROUP = [
+final List<PhonicsGroup> phonicsGroups = [
   PhonicsGroup(
     id: "1",
     characters: _phonicsCharacters.where((c) => ["s", "a", "t", "i", "p", "n"].contains(c.character)).toList(),

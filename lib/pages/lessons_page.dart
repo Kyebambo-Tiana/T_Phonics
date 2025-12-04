@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:w_phonics/data/dummy.dart';
-import 'package:w_phonics/widgets/group_item.dart';
+import 'package:w_phonics1/data/dummy.dart';
+import 'package:w_phonics1/widgets/group_item.dart';
 
 class LessonsPage extends StatefulWidget {
   const LessonsPage({super.key});
@@ -23,9 +23,9 @@ class _LessonsPageState extends State<LessonsPage> {
         
             Expanded(
               child: ListView.builder(
-                itemCount: PHONICS_GROUP.length,
+                itemCount: phonicsGroups.length,
                 itemBuilder: (BuildContext context, int index) {
-                  var group = PHONICS_GROUP[index];
+                  var group = phonicsGroups[index];
                   return GroupItem(phonicsGroup: group);
                 },
               ),

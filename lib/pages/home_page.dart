@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:w_phonics/pages/lessons_page.dart';
-import 'package:w_phonics/pages/profile_page.dart';
-import 'package:w_phonics/widgets/custom_tab_controller.dart';
+import 'package:w_phonics1/pages/lessons_page.dart';
+import 'package:w_phonics1/pages/profile_page.dart';
+import 'package:w_phonics1/widgets/custom_tab_controller.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});

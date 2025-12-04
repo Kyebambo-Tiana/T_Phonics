@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:w_phonics/pages/onboarding_page.dart';
+import 'package:w_phonics1/pages/onboarding_page.dart';
 
 void main() {
   runApp(const MyApp());
